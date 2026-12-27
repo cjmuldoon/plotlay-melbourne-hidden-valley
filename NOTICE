@@ -1,0 +1,11 @@
+Melbourne's hidden valley
+The height of the ground along Bourke Street, Melbourne, from the City of Melbourne's 2018 point cloud.
+Copyright 2026 Craig Muldoon. Made with Plotlay (https://www.getplotlay.com).
+
+CODE (python/): MIT licence (LICENSE).
+DATA (data/): CC BY 4.0 (LICENSE-DATA), made from City of Melbourne 3D Point Cloud 2018, CC BY 4.0.
+PICTURES (visuals/): CC BY 4.0. Points: City of Melbourne 3D Point Cloud 2018, CC BY 4.0. Ground: (c) Commonwealth of
+Australia (Geoscience Australia) 5 m LiDAR DEM, CC BY 4.0, and other open terrain models, via Mapterhorn. Street names
+(c) OpenStreetMap contributors, ODbL 1.0.
+
+Independent work, not endorsed by the City of Melbourne, Geoscience Australia, Melbourne Water or OpenStreetMap.
